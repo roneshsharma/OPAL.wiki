@@ -23,7 +23,7 @@ Alternatively, BLAST+ can be installed on Ubuntu system using command line: sudo
 
 NR dataset: you can download them from "ftp://ftp.ncbi.nlm.nih.gov/blast/db/" 
 
-Note: Please in file "./misc/run_local.sh" change the blastpgp & NR database path to correct addresses.
+Note: Please in file "/SPIDER2_local/misc/run_local.sh" change the blastpgp & NR database path to correct addresses.
 
 e.g. blastpgp=/usr/bin/psiblast and NR=/home/pub/blast/NR/nr
 
