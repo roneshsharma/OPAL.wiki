@@ -29,10 +29,10 @@ e.g. blastpgp=/usr/bin/psiblast and NR=/home/pub/blast/NR/nr
 
 ### **2**.Installing MoRFchibi package
 1. MoRFchibi can be downloaded from "http://www.chibi.ubc.ca/wp-content/uploads/2016/03/MCS1.03.tar.gz"
-2. Unpack: tar -zxvf MCS1.03.tar.gz 
+2. Unpack: 
+-	tar -zxvf MCS1.03.tar.gz 
 -	cd MCS1.03 
--	Compile: 
--	g++ -O3 source/mc.c source/*.cpp -o mc
+-	Compile: g++ -O3 source/mc.c source/*.cpp -o mc
 
 ### **3**.Installing MATLAB and LibSVM tool box
 1. OPAL require MATLAB to be installed. MATLAB is available from math works.
