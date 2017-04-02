@@ -28,9 +28,8 @@ Note: Please in file "/SPIDER2_local/misc/run_local.sh" change the blastpgp & NR
 e.g. blastpgp=/usr/bin/psiblast and NR=/home/pub/blast/NR/nr
 
 ### **2**.Installing MoRFchibi package
-1. MoRFchibi can be downloaded from "http://www.chibi.ubc.ca/faculty/joerg-gsponer/gsponer-lab/software/morf_chibi/morfchibi-system-downloads/"
+1. MoRFchibi can be downloaded from "www.chibi.ubc.ca/wp-content/uploads/2016/03/MCS1.03.tar.gz"
 2. Unpack: tar -zxvf MCS1.03.tar.gz 
-
 -	cd MCS1.03 
 -	Compile: 
 -	g++ -O3 source/mc.c source/*.cpp -o mc
