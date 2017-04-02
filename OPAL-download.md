@@ -17,29 +17,38 @@ OPAL requires installation of SPIDER2 package, BLAST and its databases, MoRFchib
 tar xzvf SPIDER2-hse_local.tgz
 3. Install Blast: SPIDER2 requires BLAST+  software package to be installed with NR database.
 BLAST+ can be download from NCBI: https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download
+
 Alternatively, BLAST+ can be installed on Ubuntu system using command line: sudo apt-get install blast2 
+
 NR dataset: you can download them from "ftp://ftp.ncbi.nlm.nih.gov/blast/db/" 
+
 Note: Please in file "./misc/run_local.sh" change the blastpgp & NR database path to correct addresses.
+
 e.g. -blastpgp=/usr/bin/psiblast
      -NR=/home/pub/blast/NR/nr
 
 ### **2**.Installing MoRFchibi package
 1. MoRFchibi can be downloaded from "http://www.chibi.ubc.ca/faculty/joerg-gsponer/gsponer-lab/software/morf_chibi/morfchibi-system-downloads/"
 2. Unpack: tar -zxvf MCS1.03.tar.gz 
+
 cd MCS1.03 
+
 Compile: 
+
 g++ -O3 source/mc.c source/*.cpp -o mc
 
 ### **3**.Installing MATLAB and LibSVM tool box
 1. OPAL require MATLAB to be installed. MATLAB is available from math works.
+
 2 OPAL uses LibSVM tool (Chang and lin 2011)  for classification task, LibSVM package is available at the download page: http://www.csie.ntu.edu.tw/~cjlin.
+
 Note: LibSVM  MATLAB binaries are required to be built using make file and its path to be included in “properties.txt’ file in OPAL directory.
 
 ### **3**.Installing other compilers
 1. OPAL require gawk to be installed.  Gawk can be installed on Ubuntu system using command line: sudo apt-get install gawk
 
 
-##**Using OPAL**
+###**Using OPAL**
 To use OPAL, first all the required compilers and packages mention above must be installed. Secondly, “properties.txt’ file in OPAL directory must be edited as follows:
 
 1.      Path to spider2_local misc dir must be adjusted
@@ -53,11 +62,17 @@ To use OPAL, first all the required compilers and packages mention above must be
 - if pssm file available for query sequence then should be kept in OPAL dir as  input.pssm
 
 run_OPAL.m file can be used predict MoRF scores
+
 e.g. run_OPAL('sequence');  #input query sequence 
+
 or e.g. run_OPAL('sequence','pssm'); #input pssm file if available 
+
 The input file input.fasta  will be processed and results will be saved as scores_OPAL.txt file
 
 Alternatively, PROMIS predictor can be also used similar way:
+
 e.g. run_PROMIS('sequence'); #input query sequence 
+
 or e.g. run_PROMIS('sequence','pssm'); #input pssm file if available 
+
 The input file input.fasta  will be processed and results will be saved as scores_PROMIS.txt file
