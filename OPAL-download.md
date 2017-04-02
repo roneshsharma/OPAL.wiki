@@ -54,7 +54,7 @@ To use OPAL, first all the required compilers and packages mention above must be
 -	Path to PROMIS dir must be adjusted
 -	Path to MoRFchibi MCS1.03 dir must be adjusted
 
-### **To run OPAL predictor:
+### To run OPAL predictor:
 -	query sequence in fasta format should be kept in OPAL directory as  input.fasta
 -	if pssm file available for query sequence then should be kept in OPAL directory as input.pssm
 
@@ -64,13 +64,13 @@ For demo: input sequence and pssm files are available in OPAL directory for prot
 - e.g. run_OPAL('sequence');  #input: query sequence 
 - or e.g. run_OPAL('sequence','pssm'); #input: query sequence and pssm file if available (if pssm available, it will not be computed)
 
-*The input query file will be processed and results will be saved as scores_OPAL.txt file**
+*The input query file will be processed and results will be saved as scores_OPAL.txt file*
 
 Alternatively, PROMIS predictor can be also used similar way:
 
 - e.g. run_PROMIS('sequence'); #input: query sequence 
 - or e.g. run_PROMIS('sequence','pssm'); #input: query sequence and pssm file if available
 
-*The input query file  will be processed and results will be saved as scores_PROMIS.txt file**
+*The input query file  will be processed and results will be saved as scores_PROMIS.txt file*
 
 Demo.m MATLAB file is given as a demo to run predictors OPAL and PROMIS.
