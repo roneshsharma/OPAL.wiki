@@ -12,7 +12,7 @@ To install OPAL on UNIX system
 OPAL requires installation of SPIDER2 package, BLAST and its databases, MoRFchibi package, MATLAB, GAWK and other basic compilers:
 
 ### **1**.Installing SPIDER2 package 
-1.SPIDER2 package can be downloaded from "http://sparks-lab.org/pmwiki/download/index.php?Download=yueyang/SPIDER2-hse_local.tgz"
+1. SPIDER2 package can be downloaded from "http://sparks-lab.org/pmwiki/download/index.php?Download=yueyang/SPIDER2-hse_local.tgz"
 
 2. unpack
 tar xzvf SPIDER2-hse_local.tgz
@@ -76,5 +76,4 @@ Alternatively, PROMIS predictor can be also used similar way:
 e.g. run_PROMIS('sequence'); #input query sequence 
 
 or e.g. run_PROMIS('sequence','pssm'); #input pssm file if available 
-
 The input file input.fasta  will be processed and results will be saved as scores_PROMIS.txt file
