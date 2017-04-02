@@ -11,7 +11,7 @@ To install OPAL on UNIX system
 
 OPAL requires installation of SPIDER2 package, BLAST and its databases, MoRFchibi package, MATLAB, GAWK and other basic compilers:
 
-### **1**Installing SPIDER2 package 
+### **1**.Installing SPIDER2 package 
 1.SPIDER2 package can be downloaded from "http://sparks-lab.org/pmwiki/download/index.php?Download=yueyang/SPIDER2-hse_local.tgz"
 2. unpack
 tar xzvf SPIDER2-hse_local.tgz
@@ -23,7 +23,7 @@ Note: Please in file "./misc/run_local.sh" change the blastpgp & NR database pat
 e.g. -blastpgp=/usr/bin/psiblast
      -NR=/home/pub/blast/NR/nr
 
-### **2**Installing MoRFchibi package
+### **2**.Installing MoRFchibi package
 1. MoRFchibi can be downloaded from "http://www.chibi.ubc.ca/faculty/joerg-gsponer/gsponer-lab/software/morf_chibi/morfchibi-system-downloads/"
 2. Unpack: tar -zxvf MCS1.03.tar.gz 
 cd MCS1.03 
@@ -35,7 +35,7 @@ g++ -O3 source/mc.c source/*.cpp -o mc
 2 OPAL uses LibSVM tool (Chang and lin 2011)  for classification task, LibSVM package is available at the download page: http://www.csie.ntu.edu.tw/~cjlin.
 Note: LibSVM  MATLAB binaries are required to be built using make file and its path to be included in “properties.txt’ file in OPAL directory.
 
-### **3**Installing other compilers
+### **3**.Installing other compilers
 1. OPAL require gawk to be installed.  Gawk can be installed on Ubuntu system using command line: sudo apt-get install gawk
 
 
@@ -53,11 +53,11 @@ To use OPAL, first all the required compilers and packages mention above must be
 - if pssm file available for query sequence then should be kept in OPAL dir as  input.pssm
 
 run_OPAL.m file can be used predict MoRF scores
-e.g. run_OPAL('sequence'); % input query sequence 
-or e.g. run_OPAL('sequence','pssm'); % input pssm file if available 
+e.g. run_OPAL('sequence');  #input query sequence 
+or e.g. run_OPAL('sequence','pssm'); #input pssm file if available 
 The input file input.fasta  will be processed and results will be saved as scores_OPAL.txt file
 
 Alternatively, PROMIS predictor can be also used similar way:
-e.g. run_PROMIS('sequence'); % input query sequence 
-or e.g. run_PROMIS('sequence','pssm'); % input pssm file if available 
+e.g. run_PROMIS('sequence'); #input query sequence 
+or e.g. run_PROMIS('sequence','pssm'); #input pssm file if available 
 The input file input.fasta  will be processed and results will be saved as scores_PROMIS.txt file
