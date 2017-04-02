@@ -63,10 +63,11 @@ To use OPAL, first all the required compilers and packages mention above must be
 #**run_OPAL.m file can be used predict MoRF scores
 - e.g. run_OPAL('sequence');  #input query sequence 
 - or e.g. run_OPAL('sequence','pssm'); #input pssm file if available 
-##The input file input.fasta  will be processed and results will be saved as scores_OPAL.txt file
+**The input file input.fasta  will be processed and results will be saved as scores_OPAL.txt file**
 
 Alternatively, PROMIS predictor can be also used similar way:
 
 - e.g. run_PROMIS('sequence'); #input query sequence 
 - or e.g. run_PROMIS('sequence','pssm'); #input pssm file if available 
-##The input file input.fasta  will be processed and results will be saved as scores_PROMIS.txt file
+
+**The input file input.fasta  will be processed and results will be saved as scores_PROMIS.txt file**
