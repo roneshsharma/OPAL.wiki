@@ -5,7 +5,7 @@ OPAL is available as a standalone predictor written in MATLAB and will work on U
 #**Installation**
 To install OPAL on UNIX system
 
--Unpack:  tar -zxvf OPAL.tar.gz
+-	Unpack:  tar -zxvf OPAL.tar.gz
 
 #**Installing the support packages**:
 
@@ -34,7 +34,6 @@ e.g. -blastpgp=/usr/bin/psiblast
 2. Unpack: tar -zxvf MCS1.03.tar.gz 
 
 cd MCS1.03 
-
 Compile: 
 
 g++ -O3 source/mc.c source/*.cpp -o mc
