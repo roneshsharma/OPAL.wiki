@@ -12,43 +12,52 @@ To install OPAL on UNIX system
 OPAL requires installation of SPIDER2 package, BLAST and its databases, MoRFchibi package, MATLAB, GAWK and other basic compilers:
 
 ### **1**Installing SPIDER2 package 
-SPIDER2 package can be downloaded from 
+1.SPIDER2 package can be downloaded from "http://sparks-lab.org/pmwiki/download/index.php?Download=yueyang/SPIDER2-hse_local.tgz"
+2. unpack
+tar xzvf SPIDER2-hse_local.tgz
+3. Install Blast: SPIDER2 requires BLAST+  software package to be installed with NR database.
+BLAST+ can be download from NCBI: https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download
+Alternatively, BLAST+ can be installed on Ubuntu system using command line: sudo apt-get install blast2 
+NR dataset: you can download them from "ftp://ftp.ncbi.nlm.nih.gov/blast/db/" 
+Note: Please in file "./misc/run_local.sh" change the blastpgp & NR database path to correct addresses.
+e.g. -blastpgp=/usr/bin/psiblast
+     -NR=/home/pub/blast/NR/nr
+
+### **2**Installing MoRFchibi package
+1. MoRFchibi can be downloaded from "http://www.chibi.ubc.ca/faculty/joerg-gsponer/gsponer-lab/software/morf_chibi/morfchibi-system-downloads/"
+2. Unpack: tar -zxvf MCS1.03.tar.gz 
+cd MCS1.03 
+Compile: 
+g++ -O3 source/mc.c source/*.cpp -o mc
+
+### **3**.Installing MATLAB and LibSVM tool box
+1. OPAL require MATLAB to be installed. MATLAB is available from math works.
+2 OPAL uses LibSVM tool (Chang and lin 2011)  for classification task, LibSVM package is available at the download page: http://www.csie.ntu.edu.tw/~cjlin.
+Note: LibSVM  MATLAB binaries are required to be built using make file and its path to be included in “properties.txt’ file in OPAL directory.
+
+### **3**Installing other compilers
+1. OPAL require gawk to be installed.  Gawk can be installed on Ubuntu system using command line: sudo apt-get install gawk
 
 
-To run MoRFpred-plus, HHblits software package requires nr20_latest database to be installed. 
+##**Using OPAL**
+To use OPAL, first all the required compilers and packages mention above must be installed. Secondly, “properties.txt’ file in OPAL directory must be edited as follows:
 
-nr20_latest database is available at the download page : ftp://toolkit.genzentrum.lmu.de/HH-suite/databases/
+1.      Path to spider2_local misc dir must be adjusted
+2.	Path to LibSVM MATLAB binaries must be adjusted
+3.	Path to PROMIS dir must be adjusted
+4.      Path to MoRRFchibi MCS1.03 dir must be adjusted
 
-Alternatively, uniprot20 database can be used, it is available at download page: http://wwwuser.gwdg.de/%7Ecompbiol/data/hhsuite/databases/hhsuite_dbs/
 
-Note: Extract the tar file and in “properties.txt’ file in MPP directory, line that identifies the directory path to HHblits database needs to be appropriately edited.
+###To run OPAL predictor:
+- query sequence in fasta format shoukd be kept in OPAL dir as  input.fasta
+- if pssm file available for query sequence then should be kept in OPAL dir as  input.pssm
 
-### **2**.Installing MATLAB and LibSVM tool box
+run_OPAL.m file can be used predict MoRF scores
+e.g. run_OPAL('sequence'); % input query sequence 
+or e.g. run_OPAL('sequence','pssm'); % input pssm file if available 
+The input file input.fasta  will be processed and results will be saved as scores_OPAL.txt file
 
-MoRFpred-plus require MATLAB to be installed. MATLAB is available from math works.
-
-MoRFpred-plus uses LibSVM tool (Chang and lin 2011)  for classification task, LibSVM package is available at the download page: http://www.csie.ntu.edu.tw/~cjlin.
-
-LibSVM  MATLAB binaries are required to be built using make file and its path to be included in “properties.txt’ file in MPP directory.
-
-### **3**.Installing other compilers
-
-MoRFpred-plus require gawk to be installed.  Gawk can be installed on Ubuntu system using command line: sudo apt-get install gawk
-
-##**Using MoRFpred-plus**
-
-To use MoRFpred-plus, first all the required compilers and packages mention above must be installed. Secondly, “properties.txt’ file in MPP directory must be edited as follows:
-
-1.      Path to MATLAB must be adjusted
-2.	Path to combine.m must be adjusted
-3.	Path to LibSVM MATLAB binaries must be adjusted
-4.	Path to query sequence txt file must be adjusted
-5.	Path to HHblits database (nr20_latest) must be adjusted
-6.	Path to save hmmprofile txt file  must be adjusted
-
-###To run:
-
- type sudo ./mp
-
--	The input file demo_query_seq.txt  will be processed and results will be saved to scores.txt file
-
+Alternatively, PROMIS predictor can be also used similar way:
+e.g. run_PROMIS('sequence'); % input query sequence 
+or e.g. run_PROMIS('sequence','pssm'); % input pssm file if available 
+The input file input.fasta  will be processed and results will be saved as scores_PROMIS.txt file
