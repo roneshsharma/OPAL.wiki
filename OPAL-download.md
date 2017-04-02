@@ -52,7 +52,7 @@ To use OPAL, first all the required compilers and packages mention above must be
 -	Path to spider2_local misc dir must be adjusted
 -	Path to LibSVM MATLAB binaries must be adjusted
 -	Path to PROMIS dir must be adjusted
--	Path to MoRRFchibi MCS1.03 dir must be adjusted
+-	Path to MoRFchibi MCS1.03 dir must be adjusted
 
 ### **To run OPAL predictor:
 -	query sequence in fasta format should be kept in OPAL dir as  input.fasta
