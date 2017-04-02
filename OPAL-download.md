@@ -26,19 +26,15 @@ NR dataset: you can download them from "ftp://ftp.ncbi.nlm.nih.gov/blast/db/"
 
 Note: Please in file "./misc/run_local.sh" change the blastpgp & NR database path to correct addresses.
 
-e.g. -blastpgp=/usr/bin/psiblast
-
-     -NR=/home/pub/blast/NR/nr
+e.g. blastpgp=/usr/bin/psiblast and NR=/home/pub/blast/NR/nr
 
 ### **2**.Installing MoRFchibi package
 1. MoRFchibi can be downloaded from "http://www.chibi.ubc.ca/faculty/joerg-gsponer/gsponer-lab/software/morf_chibi/morfchibi-system-downloads/"
 2. Unpack: tar -zxvf MCS1.03.tar.gz 
 
-   - cd MCS1.03 
-
-   - Compile: 
-
-   - g++ -O3 source/mc.c source/*.cpp -o mc
+-	cd MCS1.03 
+-	Compile: 
+-	g++ -O3 source/mc.c source/*.cpp -o mc
 
 ### **3**.Installing MATLAB and LibSVM tool box
 1. OPAL require MATLAB to be installed. MATLAB is available from math works.
@@ -60,22 +56,17 @@ To use OPAL, first all the required compilers and packages mention above must be
 -	Path to PROMIS dir must be adjusted
 -	Path to MoRRFchibi MCS1.03 dir must be adjusted
 
+### **To run OPAL predictor:
+-	query sequence in fasta format should be kept in OPAL dir as  input.fasta
+-	if pssm file available for query sequence then should be kept in OPAL dir as input.pssm
 
-###To run OPAL predictor:
-- query sequence in fasta format shoukd be kept in OPAL dir as  input.fasta
-- if pssm file available for query sequence then should be kept in OPAL dir as  input.pssm
-
-run_OPAL.m file can be used predict MoRF scores
-
-e.g. run_OPAL('sequence');  #input query sequence 
-
-or e.g. run_OPAL('sequence','pssm'); #input pssm file if available 
-
-The input file input.fasta  will be processed and results will be saved as scores_OPAL.txt file
+**run_OPAL.m file can be used predict MoRF scores
+- e.g. run_OPAL('sequence');  #input query sequence 
+- or e.g. run_OPAL('sequence','pssm'); #input pssm file if available 
+**The input file input.fasta  will be processed and results will be saved as scores_OPAL.txt file
 
 Alternatively, PROMIS predictor can be also used similar way:
 
-e.g. run_PROMIS('sequence'); #input query sequence 
-
-or e.g. run_PROMIS('sequence','pssm'); #input pssm file if available 
-The input file input.fasta  will be processed and results will be saved as scores_PROMIS.txt file
+- e.g. run_PROMIS('sequence'); #input query sequence 
+- or e.g. run_PROMIS('sequence','pssm'); #input pssm file if available 
+**The input file input.fasta  will be processed and results will be saved as scores_PROMIS.txt file
