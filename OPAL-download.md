@@ -14,7 +14,7 @@ To install OPAL on UNIX system
 ### **1**.Installing SPIDER2 package 
 1. SPIDER2 package can be downloaded from "http://sparks-lab.org/pmwiki/download/index.php?Download=yueyang/SPIDER2-hse_local.tgz"
 
-2. unpack
+2. unpack: 
 tar xzvf SPIDER2-hse_local.tgz
 
 3. Install Blast: SPIDER2 requires BLAST+  software package to be installed with NR database.
