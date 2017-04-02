@@ -5,7 +5,7 @@ OPAL is available as a standalone predictor written in MATLAB and will work on U
 #**Installation**
 To install OPAL on UNIX system
 
--	Unpack:  tar -zxvf OPAL.tar.gz
+-Unpack:  tar -zxvf OPAL.tar.gz
 
 #**Installing the support packages**:
 
@@ -13,8 +13,10 @@ OPAL requires installation of SPIDER2 package, BLAST and its databases, MoRFchib
 
 ### **1**.Installing SPIDER2 package 
 1.SPIDER2 package can be downloaded from "http://sparks-lab.org/pmwiki/download/index.php?Download=yueyang/SPIDER2-hse_local.tgz"
+
 2. unpack
 tar xzvf SPIDER2-hse_local.tgz
+
 3. Install Blast: SPIDER2 requires BLAST+  software package to be installed with NR database.
 BLAST+ can be download from NCBI: https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download
 
