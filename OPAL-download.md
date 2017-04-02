@@ -60,7 +60,7 @@ To use OPAL, first all the required compilers and packages mention above must be
 -	query sequence in fasta format should be kept in OPAL dir as  input.fasta
 -	if pssm file available for query sequence then should be kept in OPAL dir as input.pssm
 
-#**run_OPAL.m file can be used predict MoRF scores
+**run_OPAL.m file can be used predict MoRF scores**
 - e.g. run_OPAL('sequence');  #input query sequence 
 - or e.g. run_OPAL('sequence','pssm'); #input pssm file if available
  
