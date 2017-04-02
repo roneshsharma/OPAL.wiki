@@ -9,7 +9,7 @@ To install OPAL on UNIX system
 
 #**Installing the support packages**:
 
-OPAL requires installation of SPIDER2 package, BLAST and its databases, MoRFchibi package, MATLAB, GAWK and other basic compilers:
+-	OPAL requires installation of SPIDER2 package, BLAST and its databases, MoRFchibi package, MATLAB, GAWK and other basic compilers:
 
 ### **1**.Installing SPIDER2 package 
 1. SPIDER2 package can be downloaded from "http://sparks-lab.org/pmwiki/download/index.php?Download=yueyang/SPIDER2-hse_local.tgz"
@@ -27,21 +27,23 @@ NR dataset: you can download them from "ftp://ftp.ncbi.nlm.nih.gov/blast/db/"
 Note: Please in file "./misc/run_local.sh" change the blastpgp & NR database path to correct addresses.
 
 e.g. -blastpgp=/usr/bin/psiblast
+
      -NR=/home/pub/blast/NR/nr
 
 ### **2**.Installing MoRFchibi package
 1. MoRFchibi can be downloaded from "http://www.chibi.ubc.ca/faculty/joerg-gsponer/gsponer-lab/software/morf_chibi/morfchibi-system-downloads/"
 2. Unpack: tar -zxvf MCS1.03.tar.gz 
 
-cd MCS1.03 
-Compile: 
+   - cd MCS1.03 
 
-g++ -O3 source/mc.c source/*.cpp -o mc
+   - Compile: 
+
+   - g++ -O3 source/mc.c source/*.cpp -o mc
 
 ### **3**.Installing MATLAB and LibSVM tool box
 1. OPAL require MATLAB to be installed. MATLAB is available from math works.
 
-2 OPAL uses LibSVM tool (Chang and lin 2011)  for classification task, LibSVM package is available at the download page: http://www.csie.ntu.edu.tw/~cjlin.
+2. OPAL uses LibSVM tool (Chang and lin 2011)  for classification task, LibSVM package is available at the download page: http://www.csie.ntu.edu.tw/~cjlin.
 
 Note: LibSVM  MATLAB binaries are required to be built using make file and its path to be included in “properties.txt’ file in OPAL directory.
 
@@ -49,13 +51,14 @@ Note: LibSVM  MATLAB binaries are required to be built using make file and its p
 1. OPAL require gawk to be installed.  Gawk can be installed on Ubuntu system using command line: sudo apt-get install gawk
 
 
-###**Using OPAL**
+### **Using OPAL**
+
 To use OPAL, first all the required compilers and packages mention above must be installed. Secondly, “properties.txt’ file in OPAL directory must be edited as follows:
 
-1.      Path to spider2_local misc dir must be adjusted
-2.	Path to LibSVM MATLAB binaries must be adjusted
-3.	Path to PROMIS dir must be adjusted
-4.      Path to MoRRFchibi MCS1.03 dir must be adjusted
+-	Path to spider2_local misc dir must be adjusted
+-	Path to LibSVM MATLAB binaries must be adjusted
+-	Path to PROMIS dir must be adjusted
+-	Path to MoRRFchibi MCS1.03 dir must be adjusted
 
 
 ###To run OPAL predictor:
