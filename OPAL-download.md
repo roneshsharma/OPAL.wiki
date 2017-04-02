@@ -19,7 +19,6 @@ tar xzvf SPIDER2-hse_local.tgz
 
 3. Install Blast: SPIDER2 requires BLAST+  software package to be installed with NR database.
 BLAST+ can be download from NCBI: https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download
-
 Alternatively, BLAST+ can be installed on Ubuntu system using command line: sudo apt-get install blast2 
 
 NR dataset: you can download them from "ftp://ftp.ncbi.nlm.nih.gov/blast/db/" 
