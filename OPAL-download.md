@@ -1,23 +1,19 @@
-#**MoRFpred-plus predictor**
+#**OPAL predictor**
 
-MoRFpred-plus is available as a standalone predictor written in C code and MATLAB (see [terms and conditions] (https://github.com/roneshsharma/MoRFpred-plus/wiki/MoRFpred-plus:-Terms-and-Condition) for use). To download [please click here](https://github.com/roneshsharma/MoRFpred-plus/raw/master/MPP.tar.gz).
+OPAL is available as a standalone predictor written in MATLAB and will work on UNIX systems (see [terms and conditions] (https://github.com/roneshsharma/OPAL/wiki/OPAL:-Terms-and-Condition) for use). To download [please click here]().
 
 #**Installation**
-To install MoRFpred-plus on UNIX system
+To install OPAL on UNIX system
 
--	Unpack:  tar -zxvf MPP.tar.gz
--	cd MPP
--	Compile: make
+-	Unpack:  tar -zxvf OPAL.tar.gz
 
 #**Installing the support packages**:
 
-MoRFpred-plus requires installation of HHblits and its databases, MATLAB, GAWK and other basic compilers:
+OPAL requires installation of SPIDER2 package, BLAST and its databases, MoRFchibi package, MATLAB, GAWK and other basic compilers:
 
-### **1**.Installing HHblits and its databases
+### **1**Installing SPIDER2 package 
+SPIDER2 package can be downloaded from 
 
-HHblits can be installed using package HHsuite available at web link: https://toolkit.tuebingen.mpg.de/sections/search
-
-Alternatively, HHblits can be installed on Ubuntu system using command line: sudo apt-get install hhsuite
 
 To run MoRFpred-plus, HHblits software package requires nr20_latest database to be installed. 
 
