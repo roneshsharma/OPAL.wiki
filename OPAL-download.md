@@ -1,6 +1,6 @@
 #**OPAL predictor**
 
-OPAL is available as a standalone predictor written in MATLAB and will work on UNIX systems (see [terms and conditions] (https://github.com/roneshsharma/OPAL/wiki/OPAL:-Terms-and-Condition) for use). To download [please click here](https://github.com/roneshsharma/OPAL/raw/master/OPAL.tar.gz).
+OPAL is available as a standalone predictor written in MATLAB and will work on UNIX systems see [terms and conditions] (https://github.com/roneshsharma/OPAL/wiki/OPAL:-Terms-and-Condition) for use. To download [please click here](https://github.com/roneshsharma/OPAL/raw/master/OPAL.tar.gz).
 
 #**Installation**
 To install OPAL on UNIX system
