@@ -6,6 +6,7 @@ OPAL is available as a standalone predictor written in MATLAB and will work on U
 To install OPAL on UNIX system
 
 -	Unpack:  tar -zxvf OPAL.tar.gz
+-	cd OPAL
 
 #**Installing the support packages**:
 
