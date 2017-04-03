@@ -1,6 +1,6 @@
 #**OPAL predictor**
 
-OPAL is available as a standalone predictor written in MATLAB and will work on UNIX systems see [terms and conditions](https://github.com/roneshsharma/OPAL/wiki/OPAL:-Terms-and-Condition) for use. To download [please click here](https://github.com/roneshsharma/OPAL/raw/master/OPAL.tar.gz).
+OPAL is available as a standalone predictor written in MATLAB and will work on UNIX systems see [terms and conditions](https://github.com/roneshsharma/OPAL/wiki/OPAL:-Terms-and-Condition) for use. To download, [please click here](https://github.com/roneshsharma/OPAL/raw/master/OPAL.tar.gz).
 
 #**Installation**
 To install OPAL on UNIX system
@@ -12,14 +12,14 @@ To install OPAL on UNIX system
 
 -	OPAL requires installation of SPIDER2 package, BLAST and its databases, MoRFchibi package, MATLAB, GAWK and other basic compilers:
 
-### **1**.Installing SPIDER2 package 
+### **1**. Installing SPIDER2 package 
 1. SPIDER2 package can be downloaded from "http://sparks-lab.org/pmwiki/download/index.php?Download=yueyang/SPIDER2-hse_local.tgz"
 
 2. unpack: 
 tar xzvf SPIDER2-hse_local.tgz
 
 3. Install Blast: SPIDER2 requires BLAST+  software package to be installed with NR database.
-BLAST+ can be download from NCBI: https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download.
+BLAST+ can be downloaded from NCBI: https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download.
 Alternatively, BLAST+ can be installed on Ubuntu system using command line: sudo apt-get install blast2 
 
 NR dataset: you can download them from "ftp://ftp.ncbi.nlm.nih.gov/blast/db/" 
@@ -28,21 +28,21 @@ Note: Please in file "/SPIDER2_local/misc/run_local.sh" change the blastpgp & NR
 
 e.g. blastpgp=/usr/bin/psiblast and NR=/home/pub/blast/NR/nr
 
-### **2**.Installing MoRFchibi package
+### **2**. Installing MoRFchibi package
 1. MoRFchibi can be downloaded from "http://www.chibi.ubc.ca/wp-content/uploads/2016/03/MCS1.03.tar.gz"
 2. Unpack: 
 -	tar -zxvf MCS1.03.tar.gz 
 -	cd MCS1.03 
 -	Compile: g++ -O3 source/mc.c source/*.cpp -o mc
 
-### **3**.Installing MATLAB and LibSVM tool box
+### **3**. Installing MATLAB and LibSVM tool box
 1. OPAL require MATLAB to be installed. MATLAB is available from math works.
 
 2. OPAL uses LibSVM tool (Chang and lin 2011)  for classification task, LibSVM package is available at the download page: http://www.csie.ntu.edu.tw/~cjlin.
 
 Note: LibSVM  MATLAB binaries are required to be built using make file and its path to be included in “properties.txt’ file in OPAL directory.
 
-### **3**.Installing other compilers
+### **4**. Installing other compilers
 1. OPAL require gawk to be installed.  Gawk can be installed on Ubuntu system using command line: sudo apt-get install gawk
 
 
@@ -56,14 +56,14 @@ To use OPAL, first all the required compilers and packages mention above must be
 -	Path to MoRFchibi MCS1.03 dir must be adjusted
 
 ### To run OPAL predictor:
--	query sequence in fasta format should be kept in OPAL directory as  input.fasta
--	if pssm file available for query sequence then should be kept in OPAL directory as input.pssm
+-	The query sequence in fasta format should be kept in OPAL directory as  input.fasta
+-	if pssm file is available for query sequence, then should be kept in OPAL directory as input.pssm
 
 For demo: input sequence and pssm files are available in OPAL directory for protein sequence of length 207
 
-**run_OPAL.m file can be used predict MoRF scores**
+**run_OPAL.m file can be used to predict MoRF scores**
 - e.g. run_OPAL('sequence');  #input: query sequence 
-- or e.g. run_OPAL('sequence','pssm'); #input: query sequence and pssm file if available (if pssm available, it will not be computed)
+- or e.g. run_OPAL('sequence','pssm'); #input: query sequence and pssm file if available (if pssm file available, it will not be computed)
 
 *The input query file will be processed and results will be saved as scores_OPAL.txt file*
 
