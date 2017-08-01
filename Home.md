@@ -16,7 +16,7 @@ Welcome to the OPAL Homepage: OPAL is developed to predict MoRFs in Intrinsicall
 ### **OUTPUT**
 -	
 
-### **Citation**
+### **CITATION**
 Sharma, R., Tsunoda, T., Raicar, G., Patil, A. and Sharma, A., OPAL: Prediction of MoRF regions in Intrinsically disordered protein sequence, 2017 (Submitted).
 
 Sharma, R., Kumar, S., Tsunoda, T., Patil, A. and Sharma, A., [Predicting MoRFs in Protein Sequences using HMM Profiles](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-1375-0), BMC Bioinformatics, 2016; 17 Suppl X, S14. 
