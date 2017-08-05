@@ -30,8 +30,7 @@ Validation data
 -	[EXP53 set](www.chibi.ubc.ca/wp-content/uploads/2015/12/EXP53.class.fasta_.tar.gz) has 53 non-redundant sequences assembled by [Malhis et. al. 2015]( http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0141603)  with 25,186 residues, of which 2,432 are MoRF residues. Since EXP53 protein sequences contain MoRFs up to size of 70 residues, for evaluation MoRFs are further divided into short MoRFs (up to 30 residues) and long MoRFs (longer than 30 residues). Sequences in this set has been experimentally verified to be disordered in isolation and contain more than one MoRF section per sequence. EXP53 set is used to validate the OPAL predictor. For more details on EXP53, please see [Malhis et. al. 2015]( http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0141603)
 
 ### **OUTPUT**
--
-
+OPAL generate propensity scores for each residue to be a MoRF residue. If threshold value is required, then a value of --- is suggested for OPAL. At this threshold, OPAL has accuracies of --.
 
 ### **CITATION**
 Sharma, R., Tsunoda, T., Raicar, G., Patil, A. and Sharma, A., OPAL: Prediction of MoRF regions in Intrinsically disordered protein sequence, 2017 (Submitted).
