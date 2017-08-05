@@ -13,17 +13,23 @@ OPAL is developed to identify MoRFs in disordered protein sequences.
 -	
 
 ### **DATASETS**
--	
 
-### **OUTPUT**
 Train data
+
 •	[Train set](biomine.ece.ualberta.ca/MoRFpred/MoRF_tr.fasta) has 421 sequences collected by [Disfani et. al 2012]( https://academic.oup.com/bioinformatics/article/28/12/i75/267832/MoRFpred-a-computational-tool-for-sequence-based) with 245,984 residues, of which 5,396 are MoRF residues. Each of the sequences in this set is only annotated by a single 5 to 25 residues MoRF section. This set is used to train OPAL predictor.
 Test data
+
 •	[Test set](biomine.ece.ualberta.ca/MoRFpred/MoRF_tst.fasta) has 419 sequences collected by [Disfani et. al 2012]( https://academic.oup.com/bioinformatics/article/28/12/i75/267832/MoRFpred-a-computational-tool-for-sequence-based) with 258,829 residues, of which 5,153 are MoRF residues.
+
 •	[New set]( biomine.ece.ualberta.ca/MoRFpred/newMoRF.fasta) set has 45 sequences collected by [Disfani et. al 2012]( https://academic.oup.com/bioinformatics/article/28/12/i75/267832/MoRFpred-a-computational-tool-for-sequence-based) with 37,533 residues, of which 626 are MoRF residues.
+
 Each of the sequence in these sets is only annotated by a single 5 to 25 residues MoRF section. Test set is used to evaluate OPAL predictor, while both sets are combined into single set to compare the state-of-the-art MoRF predictors.
 Validation data 
+
 •	 [EXP53 set](www.chibi.ubc.ca/wp-content/uploads/2015/12/EXP53.class.fasta_.tar.gz) has 53 non-redundant sequences assembled by [Malhis et. al. 2015]( http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0141603)  with 25,186 residues, of which 2,432 are MoRF residues. Since EXP53 protein sequences contain MoRFs up to size of 70 residues, for evaluation MoRFs are further divided into short MoRFs (up to 30 residues) and long MoRFs (longer than 30 residues). Sequences in this set has been experimentally verified to be disordered in isolation and contain more than one MoRF section per sequence. EXP53 set is used to validate the OPAL predictor. For more details on EXP53, please see [Malhis et. al. 2015]( http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0141603)
+
+### **OUTPUT**
+-
 
 
 ### **CITATION**
