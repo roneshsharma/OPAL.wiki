@@ -17,6 +17,8 @@ OPAL is evaluated using test sets that were previously used to evaluate MoRF pre
 
 |Predictors|Precision|F-measure|AUC|Efficiency (residues/minute)|Multiple sequence alignments|Combined component predictors|
 | --- | --- |--- |--- |--- |--- |--- |
+| A| A|A |A |A |A |A |
+
 Precision and F-measure is given for TPR values of 0.3 and 0.5, respectively, for EXP53all set  and  AUC is given for TEST464 and  EXP53all sets, respectively.
 Prediction speed of each predictor is compared in the above table. Predictors that do not require multiple sequence alignments (MSA), entire test set used to calculate the speed using i5, 3.5GHz computer and predictors requiring MSA were tested using single sequence from test set (Uniprot:Q38087) with 903 residues. Predictors that were not downloadable were tested on its prediction server with single sequence (Uniprot:Q38087).
 
