@@ -12,6 +12,18 @@ OPAL is developed to identify MoRFs in disordered protein sequences.
 ### **BENCHMARKING**
 OPAL is evaluated using test sets that were previously used to evaluate MoRF predictors, MoRFpred, MoRFchibi and MoRFchibi-web. The results demonstrate that OPAL outperforms all the available MoRF predictors and is the most accurate predictor available as a practical tool for MoRF prediction. The following table benchmarks OPAL with the other state-of-the-art MoRF predictors.
 
+
+Predictors	Precision 	F-measure 	AUC 	Efficiency                   (residues/minute)	Multiple sequence alignments	Combined component predictors
+				i5 4 core 3.50GHz desktop	Server		
+ANCHOR	0.156, 0.134	0.201, 0.212	0.605, 0.615	3.9*10e+6	-	×	×
+MoRFchibi	0.334, 0.21	0.316, 0.296	0.743, 0.712	10.5*10 e+3	-	×	×
+MoRFpred	0.181, 0.147	0.226, 0.228	0.675, 0.620	-	48	√	×
+PROMIS	0.363, 0.332	0.329, 0.4	0.790, 0.818	220	-	√	×
+MORFchibi light	0.431, 0.324	 0.354, 0.392	0.777, 0.799	9.9*10 e+3	-	×	√
+MoRFchibi-web	0.495, 0.332	0.373, 0.399	0.805, 0.797	80	588	√	√
+OPAL	0.530, 0.386	0.384, 0.436	0.816, 0.836	215	-	√	√
+
+
 Precision and F-measure is given for TPR values of 0.3 and 0.5, respectively, for EXP53all set  and  AUC is given for TEST464 and  EXP53all sets, respectively.
 Prediction speed of each predictor is compared in the above table. Predictors that do not require multiple sequence alignments (MSA), entire test set used to calculate the speed using i5, 3.5GHz computer and predictors requiring MSA were tested using single sequence from test set (Uniprot:Q38087) with 903 residues. Predictors that were not downloadable were tested on its prediction server with single sequence (Uniprot:Q38087).
 
