@@ -17,6 +17,7 @@ OPAL is evaluated using test sets that were previously used to evaluate MoRF pre
 | ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |
 |ANCHOR	|0.156, 0.134	|0.201, 0.212	|0.605, 0.615	|3.9*10e+6,	-|×	|  ×|
 |MoRFchibi	|0.334, 0.21	|0.316, 0.296	|0.743, 0.712	|10.5*10 e+3,	-|×	|×|
+| ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |
 
 Precision and F-measure is given for TPR values of 0.3 and 0.5, respectively, for EXP53all set  and  AUC is given for TEST464 and  EXP53all sets, respectively.
 
