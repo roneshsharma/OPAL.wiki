@@ -16,6 +16,7 @@ OPAL is evaluated using test sets that were previously used to evaluate MoRF pre
 
 
 |Predictors|Precision|F-measure|AUC  |     Efficiency (residues/minute)   | Multiple sequence alignments|Combined component predictors|
+| ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |
 | A        | A       |A        |A    |A                                   |A                           |A 
 |
 
