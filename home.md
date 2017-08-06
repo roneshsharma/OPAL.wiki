@@ -13,7 +13,7 @@ OPAL is developed to identify MoRFs in disordered protein sequences.
 OPAL is evaluated using test sets that were previously used to evaluate MoRF predictors, MoRFpred, MoRFchibi and MoRFchibi-web. The results demonstrate that OPAL outperforms all the available MoRF predictors and is the most accurate predictor available as a practical tool for MoRF prediction. The following table benchmarks OPAL with the other state-of-the-art MoRF predictors.
 
 
-|Predictors	|Precision 	|F-measure 	|AUC 	|Efficiency(local machine)|Efficiency(server)|Multiple sequence alignments	|Combined component predictors|
+|Predictors	|Precision 	|F-measure 	|AUC 	|Efficiency (local machine)|Efficiency (server)|Multiple sequence alignments	|Combined component predictors|
 | ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |------------- |
 |ANCHOR	|0.156, 0.134	|0.201, 0.212	|0.605, 0.615	|3.9*10e+6|	-|×	|  ×|
 |MoRFchibi	|0.334, 0.210	|0.316, 0.296	|0.743, 0.712	|10.5*10 e+3|	-|×	|×|
