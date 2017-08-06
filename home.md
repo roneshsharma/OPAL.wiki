@@ -14,7 +14,7 @@ OPAL is evaluated using test sets that were previously used to evaluate MoRF pre
 
 
 |Predictors	|Precision 	|F-measure 	|AUC 	|Efficiency(local)|Efficiency(server)|Multiple sequence alignments	|Combined component predictors|
-| ------------- | ------------- |------------- |------------- |------------- ||------------- |------------- |------------- |
+| ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |------------- |
 |ANCHOR	|0.156, 0.134	|0.201, 0.212	|0.605, 0.615	|3.9*10e+6|	-|×	|  ×|
 |MoRFchibi	|0.334, 0.21	|0.316, 0.296	|0.743, 0.712	|10.5*10 e+3|	-|×	|×|
 |MoRFpred	|0.181, 0.147	|0.226, 0.228	|0.675, 0.620	|-|48|	√	|×|
