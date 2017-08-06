@@ -16,7 +16,7 @@ OPAL is evaluated using test sets that were previously used to evaluate MoRF pre
 
 
 |Predictors|Precision|F-measure|AUC|Efficiency (residues/minute)|Multiple sequence alignments||Combined component predictors|
-| --- | --- |--- |--- |--- |--- |--- |--- |
+| --- | --- |--- |--- ||--- |--- |--- |--- |
 | A| A|A |A |A |A |A |A |
 
 Precision and F-measure is given for TPR values of 0.3 and 0.5, respectively, for EXP53all set  and  AUC is given for TEST464 and  EXP53all sets, respectively.
