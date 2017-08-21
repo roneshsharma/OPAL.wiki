@@ -1,6 +1,6 @@
 ### **Welcome to the OPAL overview page: OPAL is developed to predict MoRFs in Intrinsically disordered protein sequence**
 
--	Standalone version: [please click here to download](https://github.com/roneshsharma/OPAL/wiki/OPAL-download).
+-	Standalone version: [download page](https://github.com/roneshsharma/OPAL/wiki/OPAL-download).
 
 ### **OVERVIEW**
 Intrinsically disordered proteins lack stable 3-dimensional structure and play a crucial role in performing various biological functions. Key to their biological function are the molecular recognition features (MoRFs) located within long disordered protein sequences. Computationally identifying MoRF residues in disordered protein sequences requires the process of developing feature extraction techniques and classifiers. Using feature extraction technique, important features are extracted to represent protein sequence region and in classification task, these features are used to predict the location of MoRF residues in the disordered region. Features representing a MoRF from the protein sequence can be extracted in a number of ways using syntactical and physicochemical properties, structural information and using evolutionary information.
