@@ -20,7 +20,7 @@ tar xzvf SPIDER2-hse_local.tgz
 
 3. Install Blast: SPIDER2 requires BLAST+  software package to be installed with NR database.
 BLAST+ can be downloaded from NCBI: https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download.
-Alternatively, BLAST+ can be installed on Ubuntu system using command line: sudo apt-get install blast2 
+Alternatively, BLAST+ can be installed on Ubuntu system using command line: sudo apt-get install ncbi-blast+
 
 NR dataset: you can download them from "ftp://ftp.ncbi.nlm.nih.gov/blast/db/" 
 
@@ -42,8 +42,12 @@ e.g. blastpgp=/usr/bin/psiblast and NR=/home/pub/blast/NR/nr
 
 Note: LibSVM  MATLAB binaries are required to be built using make file and its path to be included in “properties.txt’ file in OPAL directory.
 
-### **4**. Installing other compilers
-1. OPAL require gawk to be installed.  Gawk can be installed on Ubuntu system using command line: sudo apt-get install gawk
+### **4**. Installing other compilers using command line:
+ sudo apt-get install gawk
+ sudo apt-get install python
+ sudo pip install scipy
+ sudo apt-get install python-scipy
+ sudo pip install -I numpy==1.11.1
 
 
 ### **Using OPAL**
