@@ -46,10 +46,15 @@ Note: LibSVM  MATLAB binaries are required to be built using make file and its p
 
 ### **4**. Installing other compilers using command line:
  sudo apt-get install gawk
+
  sudo apt-get install python
+
  sudo pip install scipy
+
  sudo apt-get install python-scipy
+
  sudo pip install -I numpy==1.11.1
+
 
 
 ### **Using OPAL**
