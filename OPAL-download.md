@@ -38,11 +38,12 @@ e.g. blastpgp=/usr/bin/psiblast and NR=/home/pub/blast/NR/nr
 -	Compile: g++ -O3 source/mc.c source/*.cpp -o mc
 
 ### **3**. Installing MATLAB and LibSVM tool box
-1. OPAL require MATLAB to be installed. MATLAB is available from math works.
+1. If using MATLAB package, download and install MATLAB from  Mathworks OR
+if using OCTAVE package, install OCTAVE by command line: sudo apt-get install octave.
 
 2. OPAL uses LibSVM tool (Chang and lin 2011)  for classification task, LibSVM package is available at the download page: http://www.csie.ntu.edu.tw/~cjlin.
 
-Note: LibSVM  MATLAB binaries are required to be built using make file and its path to be included in “properties.txt’ file in OPAL directory.
+Note: LibSVM  MATLAB/OCATVE binaries are required to be built using make file and its path to be included in “properties.txt’ file in OPAL directory.
 
 ### **4**. Installing other compilers using command line:
  sudo apt-get install gawk
@@ -85,4 +86,4 @@ Alternatively, PROMIS predictor can be also used similar way:
 
 *The input query file  will be processed and results will be saved as scores_PROMIS.txt file*
 
-Demo.m MATLAB file is given as a demo to run predictors OPAL and PROMIS.
+Demo.m  file is given as a demo to run predictors OPAL and PROMIS using either MATLAB or OCTAVE.
