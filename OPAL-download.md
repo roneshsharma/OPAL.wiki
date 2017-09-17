@@ -2,7 +2,7 @@
 
 OPAL is available as a standalone predictor written and tested in MATLAB and will work on UNIX systems see [terms and conditions](https://github.com/roneshsharma/OPAL/wiki/OPAL:-Terms-and-Condition) for use. To download OPAL as MATLAB package, [please click here](https://github.com/roneshsharma/OPAL/raw/master/OPAL.tar.gz).
 
-OPAL is optionally available as a OCTAVE package (open-source package). [please click here to download](https://github.com/roneshsharma/OPAL/raw/master/OPAL.tar.gz). In this package OCTAVE is used instead of MATLAB.
+OPAL is optionally available as a OCTAVE package (open-source package). [Please click here to download](https://github.com/roneshsharma/OPAL/raw/master/OPAL.tar.gz). In this package OCTAVE is used instead of MATLAB.
 
 #**Installation**
 To install OPAL on UNIX system
