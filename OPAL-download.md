@@ -12,7 +12,7 @@ To install OPAL on UNIX system
 
 #**Installing the support packages**:
 
--	OPAL requires installation of SPIDER2 package, BLAST and its databases, MoRFchibi package, MATLAB, GAWK and other basic compilers:
+-	OPAL requires installation of SPIDER2 package, BLAST and its databases, MoRFchibi package, MATLAB/OCTAVE, GAWK and other basic compilers:
 
 ### **1**. Installing SPIDER2 package 
 1. SPIDER2 package can be downloaded from "http://sparks-lab.org/pmwiki/download/index.php?Download=yueyang/SPIDER2-hse_local.tgz"
