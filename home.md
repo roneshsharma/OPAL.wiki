@@ -46,7 +46,7 @@ Validation data
 OPAL generate propensity scores for each residue to be a MoRF residue. If threshold value is required, then a value of 0.58 is suggested for OPAL. At this threshold, OPAL has TPR of 0.518 and 0.432; FPR of 0.092 and 0.082 for EXP53 and TEST464 sets, respectively.
 
 ### **CITATION**
-Sharma, R., Tsunoda, T., Raicar, G., Patil, A. and Sharma, A., OPAL: Prediction of MoRF regions in Intrinsically disordered protein sequence, 2017 (Submitted).
+Sharma, R., Tsunoda, T., Raicar, G., Patil, A. and Sharma, A., [OPAL: Prediction of MoRF regions in Intrinsically disordered protein sequence](https://academic.oup.com/bioinformatics/advance-article-abstract/doi/10.1093/bioinformatics/bty032/4816796?redirectedFrom=fulltext), Bioinformatics, 2018 .
 
 Sharma, R., Kumar, S., Tsunoda, T., Patil, A. and Sharma, A., [Predicting MoRFs in Protein Sequences using HMM Profiles](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-1375-0), BMC Bioinformatics, 2016; 17 Suppl X, S14. 
 
