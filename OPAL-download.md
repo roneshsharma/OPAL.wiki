@@ -79,6 +79,8 @@ For demo: input sequence and pssm files are available in OPAL directory for prot
 
 *The input query file will be processed and results will be saved as scores_OPAL.txt file*
 
+Note: To call run_OPAL function, Demo.m file is given. If you are using OCTAVE graphical user interface you can open Demo.m and simulate. This will run run_OPAL function with default input as sequence only. If you are calling from command line, you can type  'sudo octave --eval Demo'.
+
 Alternatively, PROMIS predictor can be also used similar way:
 
 - e.g. run_PROMIS('sequence'); #input: query sequence 
